@@ -1,0 +1,125 @@
+
+div{
+    background-color: blue;
+    color: red;
+}
+.div2{
+    background-color: green;
+    color: white;
+}
+.div3{
+    background-color: yellow;
+    color: white;
+}
+.div4{
+    background-color: red;
+    color: white;
+}
+.div5{
+    background-color: purple;
+    color: black;
+}
+   
+.div6{
+    background-color: yellowgreen;
+    color:white ;
+}
+.div7{
+background-color: violet;
+color: blue;
+}
+.div8{
+    background-color: gold;
+    color: darkgreen;
+}
+.div9{
+    background-color: darkred;
+    color: ghostwhite;
+}
+.div10{
+    background-color: black;
+    color: white;
+}
+/* div{
+    width: 200px;
+    height: 100px;
+    padding: 20px;
+    background-color: blue;
+    color: aliceblue;
+    font-size: 60px;
+    font-weight: 600;
+    border: 2px solid black;
+    margin: 0px;
+} */
+/* .back{
+    background-color: blue;
+    height: 500px;
+}
+.back{
+    background-image: url(image/soccer-2699594_640.jpg) 
+} */
+
+/*  *{
+    
+}
+nav ul{
+     list-style-type: none;/*remove bullets points*/
+/*        margin: 0;
+       padding: 0;
+}
+ nav ul li{
+  float: left;/*align menu items horizontally*/
+/*  }
+ nav ul li a {
+     display: block;
+    color: blue;
+text-align: center;
+    padding: 14px 20px;
+ text-decoration: none;  
+ }  */
+/* .banner{
+    background-image:url("image/soccer-2699594_640.jpg");
+    background-size:400px ;
+    color: rgb(11, 231, 48);
+    text-align: center;
+    padding: 40px;
+    font-size: 50px;
+    width:100%;
+    height: 200px;
+    text-shadow:50px ; */
+/* } */
+/* *{
+    background-color: aqua;
+}
+nav ul{
+    list-style-type: none; /* Remove bullet points*/
+    /* margin: 0;
+    padding: 0;
+    overflow: hidden; */ 
+/* }
+nav ul li{
+    float: left; /* Align menu items horizontally*/
+/* } */
+/* nav ul li a{
+    display: block;
+    color: blue;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+nav ul li a:hover{
+    background-color: green; */
+/* } */
+.banner{
+    background-color: rgb(12, 207, 12);
+    color: antiquewhite;
+    text-align: center;
+    padding: 20px;
+    font-size: 100px;
+    position: relative;
+    animation: slide 10s infinite;
+}
+@keyframes slide{
+0%{left:100%}
+50%{left:0}
+100%{left:0}
