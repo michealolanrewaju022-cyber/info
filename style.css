@@ -1,4 +1,6 @@
-
+body{
+    background-color: blue;
+}
 div{
     background-color: blue;
     color: red;
@@ -110,7 +112,7 @@ nav ul li{
 nav ul li a:hover{
     background-color: green; */
 /* } */
-.banner{
+/* .banner{
     background-color: rgb(12, 207, 12);
     color: antiquewhite;
     text-align: center;
@@ -122,4 +124,67 @@ nav ul li a:hover{
 @keyframes slide{
 0%{left:100%}
 50%{left:0}
-100%{left:0}
+100%{left:0} */
+iframe{
+    width: 500px;
+    border-radius: 12px; 
+}
+/* p{
+    color: rgb(65, 8, 199); 
+}
+div{
+    color: blueviolet;
+    background-color: black;
+    border: dashed;
+    width: 300px;
+    height: 150px;
+    padding: 15px;
+    margin-left: 30%;
+} */
+/*  div{
+    color: yellow;
+    height: auto;
+ }
+.div2{
+    color: blue;
+    height: 100%;
+}
+.div3{
+    color: brown;
+    height: 300px;
+}
+.div4{
+    color: blueviolet;
+    height: 100px;
+} */
+.img1{
+    height: 600px;
+ }
+/* div{
+    display: block;
+}
+.div1{
+    background-color: rgb(28, 236, 9);
+    width: 100%;
+    height: 400px;
+}
+.div2{
+    background-color: red;
+    width: 100%;
+    height: 200px;
+} */
+*{
+margin-bottom: 50px;
+} 
+.di1{
+    background-color: rgb(42, 165, 48);
+}
+.di2{
+    background-color: aqua;
+}
+.di3{
+    background-color: rgb(255, 0, 191);
+}
+.di4{
+    background-color: blueviolet;
+}
